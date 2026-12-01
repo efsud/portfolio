@@ -13,3 +13,54 @@
 .featured-ouster .project-video{width:100%;margin:0 0 30px}
 .featured-ouster .project-video video{width:100%;aspect-ratio:16/9;object-fit:contain}
 .featured-ouster .ouster-caption{max-width:850px}
+
+/* Research-site layout, inspired by Interactive Operations Research. */
+:root{--ink:#242424;--muted:#626262;--blue:#365f73;--line:#e1e1e1;--pale:#f7f7f7}
+.wrap{width:min(1200px,90%)}
+.site-header{padding-block:40px;align-items:center;border:0}
+.name{font-size:25px;font-weight:500;letter-spacing:2px;text-transform:uppercase}
+.name span{font-size:12px;letter-spacing:1.3px;margin-top:9px}
+.site-header nav{font-size:16px;gap:30px}
+.project-menu{border:0;margin:0;position:relative}
+.project-menu summary{font-size:16px;padding:5px 0;list-style:none}
+.project-menu summary::-webkit-details-marker{display:none}
+.project-menu summary:after{content:'⌄';font-size:14px;margin-left:8px}
+.project-menu>div{position:absolute;right:0;top:100%;width:285px;background:white;border:1px solid var(--line);padding:12px 20px;z-index:20;box-shadow:0 8px 18px #0000000a}
+.project-menu a{display:block;font-size:15px;padding:9px 0}
+.intro{display:block;text-align:center;border-top:1px solid var(--line);padding:70px 8% 65px}
+.intro .eyebrow{font-size:14px;color:var(--muted);margin-bottom:26px}
+.intro h1{font-size:clamp(34px,4vw,54px);font-weight:400;line-height:1.23;letter-spacing:-1px;margin-bottom:30px}
+.intro-copy{font-size:20px;line-height:1.85;max-width:850px;margin:0 auto 26px}
+.text-link{font-size:16px}
+.topic-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 30px;border-block:1px solid var(--line);padding:22px 0;font-size:15px}
+.work>.section-head{display:block;text-align:center;border:0;padding:65px 0 0;margin:0}
+.section-head h2{font-size:32px;font-weight:400;margin-bottom:18px}
+.section-head>p{font-size:17px;line-height:1.7}
+.case{display:block;padding:60px 0 65px;border-bottom:1px solid var(--line)}
+.case-heading{text-align:center;margin:0 auto 35px;max-width:850px}
+.case-heading .eyebrow{font-size:12px;letter-spacing:1px;color:var(--muted);margin-bottom:15px}
+.case-heading h3,.featured-ouster .case-heading h3{font-size:34px;font-weight:400;letter-spacing:-.6px;margin-bottom:18px}
+.case-heading .client{font-size:16px;margin:0;color:var(--muted)}
+.case-content{max-width:950px;margin-inline:auto}
+.featured-ouster .case-content{max-width:none}
+.featured-ouster .ouster-caption{max-width:950px;margin:32px auto 0}
+.featured-ouster .case-heading{margin-bottom:35px}
+.project-video video{border-radius:0;border:0}
+.project-video figcaption{text-align:center;font-size:13px;margin-top:14px}
+.case-lead{text-align:center;font-size:20px;line-height:1.8;max-width:850px;margin:0 auto 35px}
+.project-part{margin-block:35px}
+.project-part h4{font-weight:500;font-size:25px}
+.result{max-width:760px;margin:35px auto 45px;border-left:0;border-block:1px solid #d7dfe3;background:#f5f8f9;padding:30px 45px}
+.about-grid{display:block}
+.about-grid>div:first-child{text-align:center;margin-bottom:35px}
+.about h2{font-size:34px;font-weight:400}
+.about-copy{max-width:900px;margin:auto}
+.about{background:#f7f7f7}
+.background-grid{max-width:1000px;margin-top:45px;gap:90px}
+.more-work{padding-bottom:50px}
+.more-work .section-head{text-align:center;border-bottom:0;margin-bottom:25px}
+.contact{display:block;text-align:center;padding-block:65px}
+.contact h2{font-size:34px;font-weight:400}
+.contact-links{align-items:center;gap:14px;margin-top:25px}
+.contact-links a{font-size:19px}
+@media(max-width:740px){.site-header{padding-block:25px;align-items:center;text-align:center;gap:25px}.name{font-size:23px}.name span{font-size:11px}.site-header nav{justify-content:center;font-size:15px;gap:22px}.project-menu summary{font-size:15px}.project-menu>div{left:0;right:auto;width:250px;text-align:left}.intro{padding:45px 0}.intro-copy{font-size:19px}.intro h1 br{display:initial}.intro .eyebrow{font-size:13px}.topic-nav{gap:10px 22px;font-size:14px;padding:18px 0}.work>.section-head{padding-top:45px}.section-head h2{font-size:28px}.case{padding-block:40px}.case-heading h3,.featured-ouster .case-heading h3{font-size:30px}.case-heading .client{font-size:15px}.case-lead{font-size:19px}.result{padding:25px}.background-grid{gap:30px}.about h2{font-size:30px}}
