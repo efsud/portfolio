@@ -4,3 +4,12 @@
 @media(max-width:740px){nav{flex-wrap:wrap;gap:12px 22px}}
 
 .project-video{margin:0 0 26px}.project-video video{display:block;width:100%;height:auto;background:#121a20;border:1px solid var(--line);border-radius:3px}.project-video figcaption{font-size:13px;color:var(--muted);margin-top:10px}.ouster-caption p{line-height:1.8}.ouster-caption .hashtags{font-size:14px;color:var(--blue);overflow-wrap:anywhere}.featured-ouster{grid-template-columns:1fr 1.8fr}.featured-ouster .case-heading h3{font-size:34px}.featured-ouster .case-content{min-width:0}@media(max-width:740px){.featured-ouster{grid-template-columns:1fr}.featured-ouster .case-heading h3{font-size:30px}}
+
+/* Give the dashboard demonstration the complete content width. */
+.featured-ouster{display:block}
+.featured-ouster .case-heading{margin-bottom:28px}
+.featured-ouster .case-heading h3{font-size:clamp(30px,3vw,42px);margin-bottom:14px}
+.featured-ouster .case-heading .client{margin-bottom:0}
+.featured-ouster .project-video{width:100%;margin:0 0 30px}
+.featured-ouster .project-video video{width:100%;aspect-ratio:16/9;object-fit:contain}
+.featured-ouster .ouster-caption{max-width:850px}
