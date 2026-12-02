@@ -64,3 +64,5 @@
 .contact-links{align-items:center;gap:14px;margin-top:25px}
 .contact-links a{font-size:19px}
 @media(max-width:740px){.site-header{padding-block:25px;align-items:center;text-align:center;gap:25px}.name{font-size:23px}.name span{font-size:11px}.site-header nav{justify-content:center;font-size:15px;gap:22px}.project-menu summary{font-size:15px}.project-menu>div{left:0;right:auto;width:250px;text-align:left}.intro{padding:45px 0}.intro-copy{font-size:19px}.intro h1 br{display:initial}.intro .eyebrow{font-size:13px}.topic-nav{gap:10px 22px;font-size:14px;padding:18px 0}.work>.section-head{padding-top:45px}.section-head h2{font-size:28px}.case{padding-block:40px}.case-heading h3,.featured-ouster .case-heading h3{font-size:30px}.case-heading .client{font-size:15px}.case-lead{font-size:19px}.result{padding:25px}.background-grid{gap:30px}.about h2{font-size:30px}}
+
+.tandem-demo{margin:40px 0;padding-top:30px;border-top:1px solid var(--line)}.tandem-demo h4{font-size:25px;font-weight:500;margin-bottom:25px}.tandem-demo .project-video{width:100%;margin-bottom:25px}.tandem-demo video{width:100%;height:auto}.tandem-demo>p{font-size:18px;line-height:1.8}
