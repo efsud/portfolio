@@ -1,0 +1,57 @@
+WEBVTT
+
+00:00.000 --> 00:05.000 line:85%
+This dashboard compares payment-based parking
+occupancy with observed and estimated occupancy.
+
+00:05.000 --> 00:09.000 line:85%
+Green locations have ground-truth observations.
+Red locations do not. Circle size shows capacity.
+
+00:09.000 --> 00:14.000 line:85%
+Choose a location without ground truth
+from the No Ground Truth Location menu.
+
+00:14.000 --> 00:19.000 line:85%
+The location popup identifies the selected site
+and shows its capacity and other attributes.
+
+00:19.000 --> 00:24.000 line:85%
+Select the date and locations,
+then click Generate Figures to update the charts.
+
+00:24.000 --> 00:29.000 line:85%
+The upper chart compares transaction-based
+occupancy with observed ground truth.
+
+00:29.000 --> 00:34.000 line:85%
+Now choose a different location
+with ground-truth observations.
+
+00:34.000 --> 00:39.000 line:85%
+Generate the figures again to compare
+these two locations for the selected date.
+
+00:39.000 --> 00:44.000 line:85%
+In the upper chart, the black line is transaction
+occupancy; the green line is observed occupancy.
+
+00:44.000 --> 00:49.000 line:85%
+The lower chart shows a site without ground truth:
+black is transaction occupancy; red is predicted occupancy.
+
+00:49.000 --> 00:54.000 line:85%
+Read the curves over time to see how the
+estimated occupancy differs from payment records.
+
+00:54.000 --> 00:59.000 line:85%
+Zoom and pan the map to inspect individual sites
+and their relationship to nearby locations.
+
+00:59.000 --> 01:03.000 line:85%
+Ground-truth observations support calibration
+where payment data alone is incomplete.
+
+01:03.000 --> 01:06.650 line:85%
+Predictions are estimates, not direct observations
+at locations without ground truth.
