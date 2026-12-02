@@ -1,0 +1,57 @@
+WEBVTT
+
+00:00.000 --> 00:04.000 line:85%
+Start with the baseline: leave parking,
+carpool, and transit cost changes at zero.
+
+00:04.000 --> 00:08.000 line:85%
+Colors show predicted staff counts for the
+selected mode. Read them against the legend.
+
+00:08.000 --> 00:12.500 line:85%
+Set an example scenario: increase parking
+cost by $20 and choose five commuting days.
+
+00:12.500 --> 00:17.000 line:85%
+Cost inputs are changes from the baseline.
+They are not the total price of a trip.
+
+00:17.000 --> 00:21.000 line:85%
+Click Apply Changes to calculate the scenario.
+The map currently displays Drive predictions.
+
+00:21.000 --> 00:25.000 line:85%
+Compare area colors using the Mode Choice
+Population legend on the right.
+
+00:25.000 --> 00:29.000 line:85%
+Select Transit and click Apply Changes
+to display the transit predictions.
+
+00:29.000 --> 00:33.000 line:85%
+Keep the cost inputs unchanged to compare
+travel modes within the same scenario.
+
+00:33.000 --> 00:37.500 line:85%
+To explore a transit incentive, enter -20
+in Transit Cost and apply the changes.
+
+00:37.500 --> 00:42.000 line:85%
+A negative cost change represents a reduction
+from the baseline. Review the updated map.
+
+00:42.000 --> 00:45.500 line:85%
+Use Toggle to hide or show the colored areas
+and centroid points above the base map.
+
+00:45.500 --> 00:49.000 line:85%
+Adjust the inputs and apply again
+to explore another scenario.
+
+00:49.000 --> 00:52.500 line:85%
+These are model-based what-if estimates,
+not observed travel counts.
+
+00:52.500 --> 00:56.000 line:85%
+Reload the dashboard to restore the defaults.
+Try it at efsud.github.io/NYGH/.
