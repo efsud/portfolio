@@ -80,3 +80,6 @@
 .case .project-video video{display:block;width:100%;height:auto;object-fit:contain}
 .tandem-demo{width:100%}
 .tandem-demo>p{max-width:950px;margin-inline:auto}
+
+#tandem>.case-content{max-width:none}
+#tandem>.case-content>p{max-width:950px;margin-inline:auto}
