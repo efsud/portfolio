@@ -1,16 +1,16 @@
 WEBVTT
 
 00:00.000 --> 00:05.000 line:85%
-This dashboard compares payment-based parking
-occupancy with observed and estimated occupancy.
+This dashboard uses Green P transaction data
+and synthetic ground truth to calibrate occupancy.
 
 00:05.000 --> 00:09.000 line:85%
-Green locations have ground-truth observations.
-Red locations do not. Circle size shows capacity.
+Green sites have synthetic ground truth; red sites
+do not. Circle size represents parking capacity.
 
 00:09.000 --> 00:14.000 line:85%
-Choose a location without ground truth
-from the No Ground Truth Location menu.
+Choose a site without synthetic ground truth
+using the No Ground Truth Location menu.
 
 00:14.000 --> 00:19.000 line:85%
 The location popup identifies the selected site
@@ -21,37 +21,37 @@ Select the date and locations,
 then click Generate Figures to update the charts.
 
 00:24.000 --> 00:29.000 line:85%
-The upper chart compares transaction-based
-occupancy with observed ground truth.
+The upper chart compares Green P transaction-based
+occupancy with synthetic ground truth.
 
 00:29.000 --> 00:34.000 line:85%
 Now choose a different location
-with ground-truth observations.
+with synthetic ground-truth occupancy.
 
 00:34.000 --> 00:39.000 line:85%
 Generate the figures again to compare
 these two locations for the selected date.
 
 00:39.000 --> 00:44.000 line:85%
-In the upper chart, the black line is transaction
-occupancy; the green line is observed occupancy.
+Upper chart: black is Green P transaction occupancy;
+green is synthetic ground-truth occupancy.
 
 00:44.000 --> 00:49.000 line:85%
-The lower chart shows a site without ground truth:
-black is transaction occupancy; red is predicted occupancy.
+Lower chart: black is Green P transaction occupancy;
+red is the model’s predicted occupancy.
 
 00:49.000 --> 00:54.000 line:85%
-Read the curves over time to see how the
-estimated occupancy differs from payment records.
+Compare the curves to see how occupancy estimates
+differ from Green P payment-based occupancy.
 
 00:54.000 --> 00:59.000 line:85%
 Zoom and pan the map to inspect individual sites
 and their relationship to nearby locations.
 
 00:59.000 --> 01:03.000 line:85%
-Ground-truth observations support calibration
-where payment data alone is incomplete.
+Synthetic ground truth supports this calibration
+demonstration; it is not field-observed occupancy.
 
 01:03.000 --> 01:06.650 line:85%
-Predictions are estimates, not direct observations
-at locations without ground truth.
+Green P transactions are the payment-data source.
+Ground truth is synthetic; predictions are estimates.
